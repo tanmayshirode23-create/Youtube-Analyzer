@@ -12,7 +12,7 @@ def build_youtub_agent():
     return Agent(
         name="YouTube Agent",
          model=Groq(
-            id="qwen/qwen3-32b"
+            id="llama-3.3-70b-versatile"
         ),
         tools=[YouTubeTools()],
         instructions=dedent("""\
